@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<palyers>
+
+    <player>
+        <name>Ayala</name>
+        <firstname>Rubén</firstname>
+        <birthDate>8 janvier 1950</birthDate>
+        <biography>Footballeur et entraîneur argentin. En tant qu'attaquant, Rubén Ayala est international argentin à 25 reprises (1969-1974) pour 11 buts.</biography>
+        <image>public/img/img1.png</image>
+    </player>
+
+    <player>
+        <name>Pollák</name>
+        <firstname>Jaroslav</firstname>
+        <birthDate>11 juillet 1947</birthDate>
+        <biography>Footballeur et entraîneur argentin. En tant qu'attaquant, Rubén Ayala est international argentin à 25 reprises (1969-1974) pour 11 buts.</biography>
+        <image>public/img/img2.png</image>
+    </player>
+
+    <player>
+        <name>Szarmach</name>
+        <firstname>Andrzej</firstname>
+        <birthDate>3 octobre 1950</birthDate>
+        <biography>Footballeur international puis entraîneur polonais. Il évolue au poste d'avant-centre de la fin des années 1960 à la fin des années 1980.</biography>
+        <image>public/img/img3.png</image>
+    </player>
+
+    <player>
+        <name>Cruyff</name>
+        <firstname>Johan</firstname>
+        <birthDate>25 avril 1947</birthDate>
+        <biography>Footballeur international néerlandais, qui évoluait au poste d'attaquant, avant de devenir entraîneur.</biography>
+        <image>public/img/img4.png</image>
+    </player>
+
+    <player>
+        <name>Santini</name>
+        <firstname>Jacques</firstname>
+        <birthDate>25 avril 1952</birthDate>
+        <biography>Footballeur français devenu entraîneur. Il fut le sélectionneur des « Bleus » du 21 août 2002 au 25 juin 2004. Il est actuellement manager général du Paris Football Club.</biography>
+        <image>public/img/img5.png</image>
+    </player>
+
+    <player>
+        <name>Ancelotti</name>
+        <firstname>Carlo</firstname>
+        <birthDate>10 juin 1959</birthDate>
+        <biography>Footballeur international italien, reconverti comme entraîneur. Surnommé Carletto ou « Il mister », le milieu de terrain connaît une brillante carrière à l'AS Rome, où il porte le brassard de capitaine et remporte un titre de champion d'Italie et quatre coupes nationales. </biography>
+        <image>public/img/img6.png</image>
+    </player>
+
+</palyers>

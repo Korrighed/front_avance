@@ -1,0 +1,46 @@
+{
+    "players": [
+        {
+            "name": "Ayala",
+            "firstname": "Rubén",
+            "birthDate": "8 janvier 1950",
+            "biography": "Footballeur et entraîneur argentin. En tant qu'attaquant, Rubén Ayala est international argentin à 25 reprises (1969-1974) pour 11 buts.",
+            "image": "public/img/img1.png"
+        },
+        {
+            "name": "Pollák",
+            "firstname": "Jaroslav",
+            "birthDate": "11 juillet 1947",
+            "biography": "Footballeur et entraîneur argentin. En tant qu'attaquant, Rubén Ayala est international argentin à 25 reprises (1969-1974) pour 11 buts.",
+            "image": "public/img/img2.png"
+        },
+        {
+            "name": "Szarmach",
+            "firstname": "Andrzej",
+            "birthDate": "3 octobre 1950",
+            "biography": "Footballeur international puis entraîneur polonais. Il évolue au poste d'avant-centre de la fin des années 1960 à la fin des années 1980.",
+            "image": "public/img/img3.png"
+        },
+        {
+            "name": "Cruyff",
+            "firstname": "Johan",
+            "birthDate": "25 avril 1947",
+            "biography": "Footballeur international néerlandais, qui évoluait au poste d'attaquant, avant de devenir entraîneur.",
+            "image": "public/img/img4.png"
+        },
+        {
+            "name": "Santini",
+            "firstname": "Jacques",
+            "birthDate": "25 avril 1952",
+            "biography": "Footballeur français devenu entraîneur. Il fut le sélectionneur des « Bleus » du 21 août 2002 au 25 juin 2004. Il est actuellement manager général du Paris Football Club.",
+            "image": "public/img/img5.png"
+        },
+        {
+            "name": "Ancelotti",
+            "firstname": "Carlo",
+            "birthDate": "10 juin 1959",
+            "biography": "Footballeur international italien, reconverti comme entraîneur. Surnommé Carletto ou « Il mister », le milieu de terrain connaît une brillante carrière à l'AS Rome, où il porte le brassard de capitaine et remporte un titre de champion d'Italie et quatre coupes nationales. ",
+            "image": "public/img/img6.png"
+        }
+    ]
+}
